@@ -63,6 +63,6 @@ Tiozão is looking for a partner for his AI. Bare metal, to throw out 40 years o
 
 ---
 
-Copyright (c) 2026 Queiroz — JRQ Soft / Area 51 News. MIT License.
+Copyright (c) 2026 Queiroz Junior — JRQ Soft / Area 51 News. MIT License.
 
 #Area51News #Tiozao #DJJuninhoQ #Q64P #JRQSoft #BareMetal
